@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bio-data | Keerthi M</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">KM<span>.dev</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="biodata.html" class="active">Bio-data</a></li>
+            </ul>
+            <div class="nav-actions no-print">
+                <button id="maskToggle" class="btn btn-ghost">🙈 Mask Contact</button>
+                <button id="themeToggle" class="btn btn-ghost">🌙 Dark</button>
+                <button id="printBtn" class="btn btn-primary">Print</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container card fade-in">
+        <div class="biodata-banner">
+            <img src="C:\Users\shamu\OneDrive\Desktop\web ass\profile.jpeg"  class="avatar-bio" onerror="this.src='https://api.dicebear.com/9.x/initials/svg?seed=JD&backgroundColor=0284c7'">
+            <div>
+                <h1>Personal Bio-data</h1>
+                <p class="muted">Official profile record for academic, internship, and verification use.</p>
+            </div>
+        </div>
+
+        <table class="biodata-table">
+            <tbody>
+                <tr><th>Full Name</th><td>Keerthi M</td></tr>
+                <tr><th>Date of Birth</th><td>17 August 2006</td></tr>
+                <tr><th>Gender</th><td>Female</td></tr>
+                <tr><th>Father's Name</th><td>Shamamurthi M</td></tr>
+                <tr><th>Mother's Name</th><td>Pushpalata M</td></tr>
+                <tr><th>Nationality</th><td>Indian</td></tr>
+                <tr><th>Languages Known</th><td>English, Hindi, Kannada</td></tr>
+                <tr><th>Hobbies</th><td>Coding, Chess, Street Photography, Reading</td></tr>
+                <tr><th>Address</th><td class="sensitive" data-real="Sir MVIT & KCDS LAadies hostel,Hunasamaranahalli, Bengaluru, 562157" data-masked="Bengaluru, KA (Hidden)">Sir MVIT & KCDS LAadies hostel,Hunasamaranahalli, Bengaluru, 562157</td></tr>
+                <tr><th>Phone</th><td class="sensitive" data-real="+91 6360057212" data-masked="+91 ••••• ••212">+91 6360057212</td></tr>
+                <tr><th>Email</th><td class="sensitive" data-real="keerthimadiwal9@gmail.com" data-masked="k•••@gmail.com">keerthimadiwal9@gmail.com</td></tr>
+            </tbody>
+        </table>
+
+        <section class="section declaration">
+            <h2>Declaration</h2>
+            <p>I hereby declare that the details above are accurate to the best of my knowledge.</p>
+            <div class="signature-row">
+                <div>
+                    <p><strong>Place:</strong> Bengaluru</p>
+                    <p><strong>Date:</strong> <span id="currentDate">21/12/2026</span></p>
+                </div>
+                <div class="signature">
+                    <p><strong>Signature:</strong> <em>Keerthi</em></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="no-print">
+        <p>&copy; 2026 Keerthi M</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

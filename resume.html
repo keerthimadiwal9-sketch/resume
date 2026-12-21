@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Keerthi M</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">KM<span>.dev</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html" class="active">Resume</a></li>
+                <li><a href="biodata.html">Bio-data</a></li>
+            </ul>
+            <div class="nav-actions no-print">
+                <button id="themeToggle" class="btn btn-ghost">🌙 Dark</button>
+                <button id="printBtn" class="btn btn-primary">Print / PDF</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container card fade-in">
+        <div class="resume-top">
+            <img src="C:\Users\shamu\OneDrive\Desktop\web ass\profile.jpeg" class="avatar-sm" onerror="this.src='https://api.dicebear.com/9.x/initials/svg?seed=JD&backgroundColor=0284c7'">
+            <div>
+                <h1>Keerthi M</h1>
+                <p class="muted">Bengaluru, India • <span class="copy-trigger" data-copy="keerthimadiwal9@gmail.com">keerthimadiwal9@gmail.com</span> • <span class="copy-trigger" data-copy="+91 6360057212">+91 6360057212</span></p>
+                <p class="muted">GitHub: github.com/keerthim • LinkedIn: linkedin.com/in/keerthim</p>
+            </div>
+        </div>
+
+        <section class="section">
+            <h2>Summary</h2>
+            <p>Computer Science engineering student focused on responsive web apps, clean UI engineering, and cloud deployments.</p>
+        </section>
+
+        <section class="section">
+            <div class="section-row">
+                <h2>Skills</h2>
+                <div class="filter-group no-print">
+                    <button class="chip active" data-filter="all">All</button>
+                    <button class="chip" data-filter="web">Web</button>
+                    <button class="chip" data-filter="lang">Languages</button>
+                    <button class="chip" data-filter="tools">Tools</button>
+                </div>
+            </div>
+
+            <div class="skill-bars">
+                <div class="skill-row" data-cat="web">
+                    <div class="skill-meta"><span>HTML5 & CSS3</span><span>90%</span></div>
+                    <div class="bar"><div class="fill" data-width="90%"></div></div>
+                </div>
+                <div class="skill-row" data-cat="web">
+                    <div class="skill-meta"><span>JavaScript & jQuery</span><span>82%</span></div>
+                    <div class="bar"><div class="fill" data-width="82%"></div></div>
+                </div>
+                <div class="skill-row" data-cat="lang">
+                    <div class="skill-meta"><span>Python</span><span>85%</span></div>
+                    <div class="bar"><div class="fill" data-width="85%"></div></div>
+                </div>
+                <div class="skill-row" data-cat="tools">
+                    <div class="skill-meta"><span>Git, SQL & Cloud Hosting</span><span>78%</span></div>
+                    <div class="bar"><div class="fill" data-width="78%"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Education</h2>
+            <div class="item">
+                <div class="item-header">
+                    <h3>B.E. in Computer Science & Engineering</h3>
+                    <span class="date">2024 – 2028</span>
+                </div>
+                <p class="muted">Sir M. Visvesvaraya Institute of Technology, Bengaluru • CGPA: 9.01 / 10</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Projects</h2>
+            <div class="project-grid">
+                <article class="mini-card">
+                    <h3>Smart Attendance Tracker</h3>
+                    <p>Responsive web tracker with attendance analytics and local storage.</p>
+                </article>
+                <article class="mini-card">
+                    <h3>Cloud Portfolio & Bio-data</h3>
+                    <p>Multi-page site with dark mode, print CSS, and interactive jQuery widgets.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <div id="toast" class="toast">Copied to clipboard!</div>
+
+    <footer class="no-print">
+        <p>&copy; 2026 Keerthi M</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
